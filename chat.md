@@ -12,6 +12,7 @@
 
 - 2026-12-14. The user requested design skills from skills.sh for a separate project based on the original supplied HTML. The existing live redesign belongs to a different repository. Keep the exact original accessible alongside the design-reviewed site.
 - Published the design-reviewed preview at https://abdulnafa.github.io/synthify-website-original/ and the exact source at https://abdulnafa.github.io/synthify-website-original/original.html. The repository is https://github.com/abdulnafa/synthify-website-original.
+- The reviewed version loads the supplied photos as separate assets to reduce the initial download on slow connections.
 
 ## Open questions / assumptions
 
