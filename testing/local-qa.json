@@ -1,0 +1,1502 @@
+{
+  "site": "http://127.0.0.1:5186/",
+  "stage": "local",
+  "views": 35,
+  "layoutChecks": 175,
+  "layout": [
+    {
+      "width": 320,
+      "id": "home",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "about",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "services",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "industries",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "contact",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "emiratization",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "saudization",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "insights",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "insight-article",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "careers",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "svc-recruitment",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "svc-executive-search",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "svc-hr-advisory",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "svc-training",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "svc-nationalization",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "svc-bpo",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "ind-technology-ai-it",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "ind-construction",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "ind-real-estate",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "ind-oil-gas-energy",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "ind-banking-financial-services",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "ind-healthcare",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "ind-manufacturing",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "ind-professional-services",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "ind-insurance-reinsurance",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "ind-hospitality",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "ind-logistics-aviation",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "ind-retail-ecommerce",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "ind-fintech",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "ind-government-education",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "ind-telecom-media",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "ind-printing-packaging",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "ind-security-risk",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "privacy",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "id": "terms",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "home",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "about",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "services",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "industries",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "contact",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "emiratization",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "saudization",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "insights",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "insight-article",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "careers",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "svc-recruitment",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "svc-executive-search",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "svc-hr-advisory",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "svc-training",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "svc-nationalization",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "svc-bpo",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "ind-technology-ai-it",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "ind-construction",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "ind-real-estate",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "ind-oil-gas-energy",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "ind-banking-financial-services",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "ind-healthcare",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "ind-manufacturing",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "ind-professional-services",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "ind-insurance-reinsurance",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "ind-hospitality",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "ind-logistics-aviation",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "ind-retail-ecommerce",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "ind-fintech",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "ind-government-education",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "ind-telecom-media",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "ind-printing-packaging",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "ind-security-risk",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "privacy",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "id": "terms",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "home",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "about",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "services",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "industries",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "contact",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "emiratization",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "saudization",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "insights",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "insight-article",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "careers",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "svc-recruitment",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "svc-executive-search",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "svc-hr-advisory",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "svc-training",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "svc-nationalization",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "svc-bpo",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "ind-technology-ai-it",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "ind-construction",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "ind-real-estate",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "ind-oil-gas-energy",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "ind-banking-financial-services",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "ind-healthcare",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "ind-manufacturing",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "ind-professional-services",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "ind-insurance-reinsurance",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "ind-hospitality",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "ind-logistics-aviation",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "ind-retail-ecommerce",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "ind-fintech",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "ind-government-education",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "ind-telecom-media",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "ind-printing-packaging",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "ind-security-risk",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "privacy",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "id": "terms",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "home",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "about",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "services",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "industries",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "contact",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "emiratization",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "saudization",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "insights",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "insight-article",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "careers",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "svc-recruitment",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "svc-executive-search",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "svc-hr-advisory",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "svc-training",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "svc-nationalization",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "svc-bpo",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "ind-technology-ai-it",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "ind-construction",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "ind-real-estate",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "ind-oil-gas-energy",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "ind-banking-financial-services",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "ind-healthcare",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "ind-manufacturing",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "ind-professional-services",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "ind-insurance-reinsurance",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "ind-hospitality",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "ind-logistics-aviation",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "ind-retail-ecommerce",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "ind-fintech",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "ind-government-education",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "ind-telecom-media",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "ind-printing-packaging",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "ind-security-risk",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "privacy",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "id": "terms",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "home",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "about",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "services",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "industries",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "contact",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "emiratization",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "saudization",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "insights",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "insight-article",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "careers",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "svc-recruitment",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "svc-executive-search",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "svc-hr-advisory",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "svc-training",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "svc-nationalization",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "svc-bpo",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "ind-technology-ai-it",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "ind-construction",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "ind-real-estate",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "ind-oil-gas-energy",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "ind-banking-financial-services",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "ind-healthcare",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "ind-manufacturing",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "ind-professional-services",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "ind-insurance-reinsurance",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "ind-hospitality",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "ind-logistics-aviation",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "ind-retail-ecommerce",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "ind-fintech",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "ind-government-education",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "ind-telecom-media",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "ind-printing-packaging",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "ind-security-risk",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "privacy",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "id": "terms",
+      "matching": true,
+      "heading": true,
+      "overflow": 0,
+      "brokenImages": 0
+    }
+  ],
+  "checks": [
+    {
+      "name": "35 client views loaded",
+      "pass": true,
+      "details": 35
+    },
+    {
+      "name": "Home has visible heading, expected title and no development overlay",
+      "pass": true
+    },
+    {
+      "name": "Review styling and behavior are present",
+      "pass": true,
+      "details": {
+        "css": true,
+        "script": true
+      }
+    },
+    {
+      "name": "Desktop hero Hire Talent opens Contact",
+      "pass": true
+    },
+    {
+      "name": "All three forms have labelled fields and required input validation",
+      "pass": true,
+      "details": [
+        {
+          "labels": true,
+          "emptyInvalid": true,
+          "options": 6,
+          "mailNote": true
+        },
+        {
+          "labels": true,
+          "emptyInvalid": true,
+          "options": 17,
+          "mailNote": true
+        },
+        {
+          "labels": true,
+          "emptyInvalid": true,
+          "options": 17,
+          "mailNote": true
+        }
+      ]
+    },
+    {
+      "name": "Employer has six services and candidate forms have 17 industry choices",
+      "pass": true
+    },
+    {
+      "name": "All forms disclose the email-app handoff",
+      "pass": true
+    },
+    {
+      "name": "Keyboard opens Services and reaches first service link",
+      "pass": true
+    },
+    {
+      "name": "Escape collapses Services and restores focus to its button",
+      "pass": true
+    },
+    {
+      "name": "Industry filter and reset show 17 / 7 / 17 cards",
+      "pass": true
+    },
+    {
+      "name": "Industry card opens technology detail",
+      "pass": true
+    },
+    {
+      "name": "Mobile menu opens with exposed state",
+      "pass": true
+    },
+    {
+      "name": "Mobile Careers navigation switches the view and collapses menu",
+      "pass": true
+    },
+    {
+      "name": "Escape closes mobile navigation",
+      "pass": true
+    },
+    {
+      "name": "Internal anchors point to a view or document element",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "No browser runtime or network errors",
+      "pass": true,
+      "details": []
+    }
+  ],
+  "failures": []
+}

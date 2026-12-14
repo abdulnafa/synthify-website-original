@@ -1,0 +1,3 @@
+# Local copies of design skills are installed per workspace.
+.agents/skills/
+skills-lock.json
